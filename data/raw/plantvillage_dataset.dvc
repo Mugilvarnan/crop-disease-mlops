@@ -1,0 +1,6 @@
+outs:
+- md5: 85b5237e7f5fa45f16a20d2861fafaba.dir
+  size: 2180207308
+  nfiles: 162916
+  hash: md5
+  path: plantvillage_dataset
